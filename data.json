@@ -2771,12 +2771,12 @@
     },
     {
       "date": "2026-12-18",
-      "myasp": 0,
+      "myasp": 9,
       "line": 0
     },
     {
       "date": "2026-12-19",
-      "myasp": 0,
+      "myasp": 2,
       "line": 0
     },
     {
@@ -6142,11 +6142,11 @@
       "this_month": 0
     }
   },
-  "last_checked": "2026-12-18T06:28:39Z",
+  "last_checked": "2026-12-19T06:06:11Z",
   "meta_fetch_status": {
     "ok": false,
-    "checked_at": "2026-12-18T06:28:39Z",
-    "message": "Meta API HTTP 400: Error validating access token: Session has expired on Friday, 17-Jul-26 20:07:38 PDT. The current time is Thursday, 17-Dec-26 22:28:39 PST. / type=OAuthException / code=190 / subcode=463 / fbtrace_id=AyxF9uBRubmG_Wxn6cU5Gev",
+    "checked_at": "2026-12-19T06:06:11Z",
+    "message": "Meta API HTTP 400: Error validating access token: Session has expired on Friday, 17-Jul-26 20:07:38 PDT. The current time is Friday, 18-Dec-26 22:06:11 PST. / type=OAuthException / code=190 / subcode=463 / fbtrace_id=AGjTaCE8zhQyAMV5BgyaXu3",
     "note": "Meta API の取得に失敗したため、前回成功時のMeta数値を保持しています。"
   }
 }
